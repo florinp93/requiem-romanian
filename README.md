@@ -1,8 +1,9 @@
 # A Plague Tale: Requiem — Romanian translation
+<img width="1672" height="941" alt="A Plague Tale_ Requiem – Traducere Română" src="https://github.com/user-attachments/assets/242fee69-1c1e-42e3-8a56-6c2864b59df8" />
 
 **Traducere neoficială în limba română, realizată de zerkiller93 (Zerk Mods).**
 
-[Descarcă / Download](https://github.com/florinp93/requiem-romanian/releases/latest) · [Raportează o problemă / Report an issue](https://github.com/florinp93/requiem-romanian/issues) · [Pagina originală și capturi de ecran](https://mods.zerk.cloud/mods/a-plague-tale-requiem)
+[Descarcă / Download](https://github.com/florinp93/requiem-romanian/releases/latest) · [Raportează o problemă / Report an issue](https://github.com/florinp93/requiem-romanian/issues) 
 
 ## Română
 
