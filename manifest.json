@@ -1,0 +1,27 @@
+{
+  "name": "A Plague Tale: Requiem - Romanian translation (unofficial)",
+  "version": "1.0.0",
+  "files": [
+    {
+      "game_path": "TRTEXT/tt01.pc",
+      "kind": "replace",
+      "source": "files/tt01.pc",
+      "original_sha256": "a54818b4be2ba3c39fac118df581919d47aec7e38423b6f162bc7bbcb0dfa0f0",
+      "modded_sha256": "be4361c58f13a7503d983e2144a8f4cf83ab0f245e5ae042f84bf8ea256334b0"
+    },
+    {
+      "game_path": "FONT/ENGLISH.DPC",
+      "kind": "patch",
+      "source": "files/ENGLISH.DPC.patch",
+      "original_sha256": "4dbcce92c2450ffdf7e8367ee0ef95ab8e55d6151ac9f958895513bb68070d85",
+      "modded_sha256": "a1a073884c517d9ee5a77c4ec05c8109d8e8f6c3db3b636c2dbf4a3dc32c2221"
+    },
+    {
+      "game_path": "UPDATE/UPDATED1.DPC",
+      "kind": "patch",
+      "source": "files/UPDATED1.DPC.patch",
+      "original_sha256": "987a605474bd6fa245b462e973029d831e34fecfb85fa053c47504e251a985cb",
+      "modded_sha256": "a1149de055ad7406e21038f26fbb4bf1ed6fbe1ebfda44828c05a449c8f584fe"
+    }
+  ]
+}

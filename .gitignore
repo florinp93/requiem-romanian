@@ -1,0 +1,5 @@
+RO_mod_backup/
+*.ro_tmp
+*.zip
+.DS_Store
+Thumbs.db
